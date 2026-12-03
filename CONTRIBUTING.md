@@ -1,3 +1,10 @@
+<p>
+  <strong>All contributions must target the <code>dev</code> branch.</strong>
+  Fork the repository, check out <code>dev</code>, and open the pull request
+  against <code>xfetch-cli/logos:dev</code>. <code>main</code> is the release
+  branch; pull requests opened against <code>main</code> will not be merged.
+</p>
+
 <div align="center">
   <h1> Contributing to the Logo Catalog</h1>
   <p>Thank you for your interest in contributing logos!</p>
